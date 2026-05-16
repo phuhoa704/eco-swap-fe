@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#191c1e",
+                    "on-tertiary-fixed": "#00210c",
+                    "surface-tint": "#256a48",
+                    "on-secondary-fixed-variant": "#294e3f",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#bfc9c0",
+                    "tertiary-container": "#00602e",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#c3ecd7",
+                    "surface-dim": "#d8dadc",
+                    "inverse-surface": "#2d3133",
+                    "background": "#f7f9fb",
+                    "outline": "#707972",
+                    "on-primary-fixed": "#002111",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-container": "#155e3d",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#002115",
+                    "on-primary-container": "#8fd5ab",
+                    "tertiary-fixed": "#6dfe9c",
+                    "on-surface-variant": "#404942",
+                    "surface-container": "#eceef0",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#004620",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "primary": "#004529",
+                    "on-surface": "#191c1e",
+                    "tertiary-fixed-dim": "#4de082",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-fixed": "#abf2c7",
+                    "on-tertiary-fixed-variant": "#005227",
+                    "secondary-fixed-dim": "#a8cfbc",
+                    "surface-container-low": "#f2f4f6",
+                    "primary-fixed-dim": "#90d5ac",
+                    "inverse-primary": "#90d5ac",
+                    "on-tertiary-container": "#4de082",
+                    "on-primary-fixed-variant": "#005232",
+                    "surface": "#f7f9fb",
+                    "secondary-fixed": "#c3ecd7",
+                    "surface-variant": "#e0e3e5",
+                    "on-secondary-container": "#476c5b",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#416656",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "lg": "40px",
+                    "md": "24px",
+                    "xl": "64px",
+                    "container-padding": "20px",
+                    "card-gap": "16px",
+                    "sm": "12px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "display": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .organic-blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(80px);
+            opacity: 0.05;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Background Ornaments -->
+<div class="organic-blob bg-primary w-[600px] h-[600px] -top-48 -left-48"></div>
+<div class="organic-blob bg-tertiary-fixed w-[500px] h-[500px] top-1/2 -right-24"></div>
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-on-background shadow-sm docked full-width top-0 z-50 sticky">
+<div class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-xl">
+<span class="font-display text-display font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<div class="hidden md:flex items-center gap-md">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-body-md text-body-md" href="#">Discover</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md transition-colors" href="#">List Item</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md transition-colors" href="#">My Dashboard</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="flex items-center gap-sm">
+<button class="p-2 hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="location_on">location_on</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+</div>
+<img alt="User profile avatar" class="w-10 h-10 rounded-full border-2 border-primary-fixed" data-alt="A professional headshot of a friendly individual with a warm smile, set against a soft-focus indoor background. The lighting is natural and bright, matching a clean light-mode interface. The image emphasizes trust and community, with a polished yet approachable feel consistent with a premium neighborly service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq1D7Iy9KtR4uKova_Sypf7GHsmBctc6k67vhUk-gEJ5f2EgZpLv77v40MuJV5ZmHGxQ88_0tIB3paOiTc4k0hhBqHJwO5vxfm3-6je-3wvOBUyKF2dTP04-HezKGIJjDnW09JlkKS7KHmn3IlKZRUnjN5sb_WKZiH91SH5N6LXdIIdS6ncmVAW4Nug_xdHvBfcTp-TXTWtOZKOqiM81v6RPFQXXQrnWh5t3KQiQcbIHIyJUUQ_IpgmVhc5H36__pkqpBT0dzZu4Y"/>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-container-padding py-lg">
+<!-- Search & Filter Section -->
+<section class="mb-xl">
+<div class="flex flex-col md:flex-row gap-md items-stretch">
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary bg-surface-container-lowest transition-all font-body-md text-body-md outline-none" placeholder="Search for eco-friendly treasures..." type="text"/>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-low px-4 py-2 rounded-xl border border-outline-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="distance">distance</span>
+<select class="bg-transparent border-none focus:ring-0 font-label-sm text-label-sm text-on-surface-variant cursor-pointer">
+<option>Within 5 miles</option>
+<option>Within 10 miles</option>
+<option>Within 25 miles</option>
+<option>Anywhere</option>
+</select>
+</div>
+<button class="bg-primary text-on-primary px-xl py-4 rounded-full font-label-sm text-label-sm flex items-center gap-sm hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                    List Item
+                </button>
+</div>
+</section>
+<!-- Category Scroll -->
+<section class="mb-xl overflow-hidden">
+<div class="flex gap-md overflow-x-auto pb-4 scrollbar-hide">
+<button class="flex-none px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm whitespace-nowrap shadow-sm">All Items</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Electronics</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Clothes</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Home</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Furniture</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Books</button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap hover:bg-secondary-container transition-colors">Garden</button>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Sidebar: What You Need -->
+<aside class="lg:col-span-3 order-2 lg:order-1">
+<div class="sticky top-28 bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-sm">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">What You Need</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-lg">Help your neighbors find these items!</p>
+<div class="space-y-md">
+<div class="p-sm bg-secondary-container/30 rounded-lg border border-secondary-fixed-dim">
+<p class="font-label-sm text-on-secondary-container mb-xs">Requested by Sarah</p>
+<h3 class="font-body-md font-bold mb-xs">Baby Stroller</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span>
+<span class="text-[12px]">0.8 miles away</span>
+</div>
+</div>
+<div class="p-sm bg-surface-container-high rounded-lg border border-outline-variant">
+<p class="font-label-sm text-on-surface-variant mb-xs">Requested by Marcus</p>
+<h3 class="font-body-md font-bold mb-xs">Electric Drill</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span>
+<span class="text-[12px]">1.5 miles away</span>
+</div>
+</div>
+<div class="p-sm bg-surface-container-high rounded-lg border border-outline-variant">
+<p class="font-label-sm text-on-surface-variant mb-xs">Requested by Elena</p>
+<h3 class="font-body-md font-bold mb-xs">Yoga Mat</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span>
+<span class="text-[12px]">3 miles away</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-lg text-primary font-label-sm text-label-sm hover:underline flex items-center justify-center gap-xs">
+                        View all requests
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</aside>
+<!-- Main Content: Item Grid -->
+<section class="lg:col-span-9 order-1 lg:order-2">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md">
+<!-- Item Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-lg transition-all flex flex-col">
+<div class="relative aspect-square overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully crafted wooden micro desk in a bright, sunlit minimalist room. The desk is surrounded by lush green houseplants and soft organic shadows. The lighting is warm and natural, creating a serene and sustainable atmosphere. High-end photography highlights the natural grain of the wood against a clean, off-white background with forest green accents." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary px-3 py-1 rounded-full text-label-sm font-label-sm">Available</span>
+</div>
+<button class="absolute top-4 right-4 bg-surface/80 backdrop-blur-md p-2 rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-md text-body-lg font-bold group-hover:text-primary transition-colors">Wooden micro desk</h3>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Free</span>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md">
+<span class="material-symbols-outlined text-[18px]" data-icon="near_me">near_me</span>
+<span class="text-label-sm font-label-sm">2 miles away</span>
+</div>
+<button class="mt-auto w-full py-3 rounded-lg border-2 border-secondary text-secondary font-label-sm text-label-sm hover:bg-secondary hover:text-on-secondary transition-colors active:scale-95">
+                                Make an offer
+                            </button>
+</div>
+</div>
+<!-- Item Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-lg transition-all flex flex-col">
+<div class="relative aspect-square overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vintage-style sustainable item being showcased in a modern, clean indoor setting with plenty of natural light. The aesthetic is tactile and minimalist, featuring soft green and neutral tones that reflect an eco-conscious lifestyle. The background is uncluttered, emphasizing the item's quality and texture within a neighborly, community-focused marketplace environment." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary px-3 py-1 rounded-full text-label-sm font-label-sm">Available</span>
+</div>
+<button class="absolute top-4 right-4 bg-surface/80 backdrop-blur-md p-2 rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-md text-body-lg font-bold group-hover:text-primary transition-colors">Eco Kitchen Set</h3>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Swap Only</span>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md">
+<span class="material-symbols-outlined text-[18px]" data-icon="near_me">near_me</span>
+<span class="text-label-sm font-label-sm">0.5 miles away</span>
+</div>
+<button class="mt-auto w-full py-3 rounded-lg border-2 border-secondary text-secondary font-label-sm text-label-sm hover:bg-secondary hover:text-on-secondary transition-colors active:scale-95">
+                                Make an offer
+                            </button>
+</div>
+</div>
+<!-- Item Card 3 (Placeholder) -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-lg transition-all flex flex-col">
+<div class="relative aspect-square overflow-hidden bg-surface-container-highest flex items-center justify-center">
+<div class="text-center p-md">
+<span class="material-symbols-outlined text-[48px] text-outline mb-sm" data-icon="eco">eco</span>
+<p class="text-label-sm text-outline">Furniture Item Incoming</p>
+</div>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-label-sm font-label-sm">Pending</span>
+</div>
+</div>
+<div class="p-md flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-md text-body-lg font-bold">Mid-century Armchair</h3>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Swap Only</span>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md">
+<span class="material-symbols-outlined text-[18px]" data-icon="near_me">near_me</span>
+<span class="text-label-sm font-label-sm">4.2 miles away</span>
+</div>
+<button class="mt-auto w-full py-3 rounded-lg border-2 border-outline text-outline font-label-sm text-label-sm cursor-not-allowed">
+                                Reserved
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-on-background border-t border-outline-variant dark:border-outline full-width">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-container-padding py-xl max-w-7xl mx-auto gap-md">
+<div class="flex flex-col gap-sm items-center md:items-start">
+<span class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-fixed text-center md:text-left">
+                    © 2024 EcoSwap. All rights reserved.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-all hover:underline" href="#">Community Guidelines</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-all hover:underline" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-all hover:underline" href="#">Help Center</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-all hover:underline" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-all hover:underline" href="#">Privacy Policy</a>
+</div>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="public">public</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

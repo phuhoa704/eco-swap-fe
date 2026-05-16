@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#256a48",
+                        "secondary-fixed": "#c3ecd7",
+                        "secondary-container": "#c3ecd7",
+                        "primary": "#004529",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#4de082",
+                        "on-tertiary-fixed-variant": "#005227",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#90d5ac",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary-fixed": "#6dfe9c",
+                        "on-background": "#191c1e",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed-dim": "#90d5ac",
+                        "tertiary": "#004620",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary-fixed": "#00210c",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#abf2c7",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "on-primary-fixed-variant": "#005232",
+                        "on-primary-container": "#8fd5ab",
+                        "inverse-surface": "#2d3133",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed": "#002111",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "outline": "#707972",
+                        "surface-container": "#eceef0",
+                        "outline-variant": "#bfc9c0",
+                        "on-tertiary-container": "#4de082",
+                        "on-secondary-fixed": "#002115",
+                        "error-container": "#ffdad6",
+                        "secondary": "#416656",
+                        "tertiary-container": "#00602e",
+                        "on-surface-variant": "#404942",
+                        "primary-container": "#155e3d",
+                        "on-secondary-container": "#476c5b",
+                        "surface-bright": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "container-padding": "20px",
+                        "card-gap": "16px",
+                        "base": "8px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "xs": "4px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #bfc9c0;
+            border-radius: 10px;
+        }
+        .glass-bg {
+            background: rgba(247, 249, 251, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-fixed min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="bg-surface docked full-width top-0 shadow-sm z-50">
+<nav class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-lg">
+<span class="font-display text-display font-bold text-primary">EcoSwap</span>
+<div class="hidden md:flex gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Discover</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">List Item</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 transition-colors" href="#">My Dashboard</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-lg transition-colors active:scale-95 duration-200" data-icon="location_on">location_on</button>
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-lg transition-colors active:scale-95 duration-200" data-icon="notifications">notifications</button>
+<img alt="User profile avatar" class="w-10 h-10 rounded-full object-cover border-2 border-primary-fixed" data-alt="A professional close-up portrait of a friendly neighborhood community member with a warm smile. The lighting is soft, natural, and bright, reflecting an optimistic and sustainable lifestyle. The background is a clean, minimalist indoor setting with subtle hints of green plants, echoing the EcoSwap brand identity." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+</nav>
+</header>
+<main class="flex-grow flex max-w-7xl mx-auto w-full px-container-padding py-md gap-md overflow-hidden h-[calc(100vh-140px)]">
+<!-- Sidebar: Conversations List -->
+<aside class="hidden md:flex flex-col w-1/3 bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-outline-variant">
+<div class="p-md border-b border-outline-variant bg-surface-container">
+<h2 class="font-display text-headline-md text-primary">Messages</h2>
+<div class="mt-sm relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary text-body-md" placeholder="Search conversations..." type="text"/>
+</div>
+</div>
+<div class="flex-grow overflow-y-auto custom-scrollbar">
+<!-- Active Conversation -->
+<div class="p-md flex gap-sm bg-secondary-fixed/30 border-l-4 border-primary cursor-pointer transition-all">
+<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Close-up profile of a user named Sarah, showing a kind face and a welcoming expression. She is set against a brightly lit, eco-conscious home environment with soft daylight and green foliage. The aesthetic is clean, modern, and trust-building for a community exchange platform." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline">
+<span class="font-bold text-on-surface truncate">Sarah Miller</span>
+<span class="text-xs text-outline">10:45 AM</span>
+</div>
+<p class="text-body-md text-primary font-semibold truncate">Is the vintage lamp still available?</p>
+<div class="mt-xs flex items-center gap-xs">
+<span class="px-2 py-0.5 bg-mint-100 text-primary text-[10px] font-bold rounded-full uppercase tracking-wider bg-secondary-fixed">Exchange Pending</span>
+</div>
+</div>
+</div>
+<!-- Other Conversations -->
+<div class="p-md flex gap-sm hover:bg-surface-container-low cursor-pointer transition-all border-b border-outline-variant/30">
+<div class="w-12 h-12 rounded-full bg-primary-fixed-dim flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline">
+<span class="font-semibold text-on-surface truncate">David Chen</span>
+<span class="text-xs text-outline">Yesterday</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate">Thanks again for the succulents!</p>
+</div>
+</div>
+<div class="p-md flex gap-sm hover:bg-surface-container-low cursor-pointer transition-all border-b border-outline-variant/30">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed-dim flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="account_circle">account_circle</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline">
+<span class="font-semibold text-on-surface truncate">EcoGroup East Side</span>
+<span class="text-xs text-outline">Mon</span>
+</div>
+<p class="text-body-md text-on-surface-variant truncate">The community swap meet starts at...</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Pane: Active Chat -->
+<section class="flex flex-col flex-grow bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-outline-variant relative">
+<!-- Chat Header -->
+<header class="p-sm md:p-md border-b border-outline-variant flex justify-between items-center bg-surface-container-low">
+<div class="flex items-center gap-sm">
+<button class="md:hidden material-symbols-outlined text-on-surface-variant" data-icon="arrow_back">arrow_back</button>
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Avatar of Sarah Miller, a community member, appearing friendly and trustworthy. The image is brightly lit with high-key soft lighting, emphasizing a clean and minimalist light-mode aesthetic in line with the EcoSwap brand." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div>
+<h3 class="font-bold text-on-surface leading-tight">Sarah Miller</h3>
+<span class="text-xs text-secondary font-semibold flex items-center gap-1">
+<span class="w-2 h-2 bg-tertiary-fixed-dim rounded-full"></span> Online
+                        </span>
+</div>
+</div>
+<!-- Item Card Snippet -->
+<div class="flex items-center gap-sm p-2 bg-surface rounded-lg border border-outline-variant/50 max-w-[240px] md:max-w-xs cursor-pointer hover:shadow-sm transition-all">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="A beautifully maintained vintage mid-century modern desk lamp with a warm patina. The lamp is photographed in a bright, minimalist studio setting with soft natural light. The background is a clean off-white, emphasizing the organic shapes and sustainable quality of the item being exchanged." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+<div class="min-w-0">
+<p class="text-xs font-bold text-on-surface truncate">Vintage Brass Lamp</p>
+<p class="text-[10px] text-primary font-bold">Trading for: Ceramic Planter</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant ml-auto" data-icon="chevron_right">chevron_right</span>
+</div>
+</header>
+<!-- Message Thread -->
+<div class="flex-grow overflow-y-auto p-md space-y-md custom-scrollbar bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] bg-opacity-5">
+<!-- Date Separator -->
+<div class="flex justify-center">
+<span class="px-3 py-1 bg-surface-container text-outline text-[11px] font-bold rounded-full uppercase tracking-widest">Today</span>
+</div>
+<!-- Incoming Message -->
+<div class="flex gap-sm max-w-[85%]">
+<img class="w-8 h-8 rounded-full self-end mb-1" data-alt="Small thumbnail profile of Sarah, showing her consistent friendly appearance. The image is high-quality, bright, and modern, fitting perfectly into the minimalist and neighborly interface of the app." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div class="flex flex-col gap-1">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-2xl rounded-bl-none shadow-sm">
+<p class="text-body-md">Hello! I saw your post for the vintage lamp. Is it still available for the swap with my ceramic planter?</p>
+</div>
+<span class="text-[10px] text-outline ml-1">10:42 AM</span>
+</div>
+</div>
+<!-- Outgoing Message -->
+<div class="flex flex-row-reverse gap-sm ml-auto max-w-[85%]">
+<div class="flex flex-col items-end gap-1">
+<div class="bg-primary text-on-primary p-sm rounded-2xl rounded-br-none shadow-md">
+<p class="text-body-md">Hi Sarah! Yes, it's still available. Your planter looks beautiful and would be a perfect trade.</p>
+</div>
+<span class="text-[10px] text-outline mr-1">10:45 AM</span>
+</div>
+</div>
+<!-- Incoming Message with Image -->
+<div class="flex gap-sm max-w-[85%]">
+<img class="w-8 h-8 rounded-full self-end mb-1" data-alt="Small profile icon of Sarah Miller, maintaining the visual consistency of the chat thread with soft lighting and a bright, friendly aesthetic." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div class="flex flex-col gap-1">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-2xl rounded-bl-none shadow-sm">
+<p class="text-body-md">Great! Here is a closer look at the planter just to be sure.</p>
+<div class="mt-sm rounded-lg overflow-hidden border border-outline-variant">
+<img class="w-full h-48 object-cover" data-alt="Close-up detail of a handcrafted ceramic planter with an organic, textured glaze. The planter is presented in a bright, modern light with soft shadows, highlighting its tactile quality and sustainable appeal. The shot is clean, professional, and fits the tactile-minimalist aesthetic of the platform." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+</div>
+</div>
+<span class="text-[10px] text-outline ml-1">10:46 AM</span>
+</div>
+</div>
+<!-- System Message -->
+<div class="flex justify-center py-sm">
+<div class="bg-secondary-container/50 border border-secondary px-4 py-2 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="handshake" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<span class="text-label-sm text-on-secondary-container">Sarah has proposed a meeting at Central Park Community Center</span>
+</div>
+</div>
+</div>
+<!-- Message Input -->
+<footer class="p-md bg-surface-container-low border-t border-outline-variant">
+<div class="flex items-end gap-sm bg-surface-container-lowest border border-outline rounded-xl p-2 focus-within:ring-2 focus-within:ring-primary transition-all">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary p-2 transition-colors" data-icon="add_circle">add_circle</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary p-2 transition-colors" data-icon="image">image</button>
+<textarea class="flex-grow bg-transparent border-none focus:ring-0 text-body-md py-2 resize-none max-h-32 min-h-[40px] custom-scrollbar" placeholder="Type your message..." rows="1"></textarea>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="send" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest border-t border-outline-variant mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-container-padding py-xl max-w-7xl mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-display text-headline-md font-bold text-primary">EcoSwap</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 EcoSwap. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Community Guidelines</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Help Center</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<!-- Background Ornaments (Style Guidance) -->
+<div class="fixed top-20 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+<div class="fixed bottom-20 -right-20 w-[500px] h-[500px] bg-tertiary-fixed-dim/10 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+</body></html>

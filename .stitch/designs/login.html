@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSwap - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .organic-blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(60px);
+            opacity: 0.08;
+            border-radius: 50%;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#256a48",
+                        "secondary-fixed": "#c3ecd7",
+                        "secondary-container": "#c3ecd7",
+                        "primary": "#004529",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#4de082",
+                        "on-tertiary-fixed-variant": "#005227",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#90d5ac",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary-fixed": "#6dfe9c",
+                        "on-background": "#191c1e",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed-dim": "#90d5ac",
+                        "tertiary": "#004620",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary-fixed": "#00210c",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#abf2c7",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "on-primary-fixed-variant": "#005232",
+                        "on-primary-container": "#8fd5ab",
+                        "inverse-surface": "#2d3133",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed": "#002111",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "outline": "#707972",
+                        "surface-container": "#eceef0",
+                        "outline-variant": "#bfc9c0",
+                        "on-tertiary-container": "#4de082",
+                        "on-secondary-fixed": "#002115",
+                        "error-container": "#ffdad6",
+                        "secondary": "#416656",
+                        "tertiary-container": "#00602e",
+                        "on-surface-variant": "#404942",
+                        "primary-container": "#155e3d",
+                        "on-secondary-container": "#476c5b",
+                        "surface-bright": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "container-padding": "20px",
+                        "card-gap": "16px",
+                        "base": "8px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "xs": "4px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- Auth Layout Wrapper -->
+<main class="flex-grow flex items-stretch overflow-hidden relative">
+<!-- Background Ornaments -->
+<div class="organic-blob bg-tertiary w-[500px] h-[500px] -top-20 -left-20"></div>
+<div class="organic-blob bg-primary w-[400px] h-[400px] bottom-0 right-0"></div>
+<!-- Left Column: Visual/Marketing (Split Screen) -->
+<div class="hidden lg:flex lg:w-1/2 relative bg-primary items-center justify-center p-xl overflow-hidden">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="A vibrant community garden scene where diverse neighbors are cheerfully exchanging home-grown vegetables and potted plants in a sunny, lush green environment. The atmosphere is warm, neighborly, and sustainable, featuring soft morning sunlight filtering through leaves. The visual style is high-end lifestyle photography with a focus on tactile details and organic textures, perfectly aligned with a forest green and mint color palette." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+<div class="relative z-10 max-w-lg text-center">
+<div class="mb-lg">
+<span class="font-display text-display font-bold text-primary-fixed">EcoSwap</span>
+</div>
+<h2 class="font-headline-md text-display text-on-primary mb-md">Join the circular community.</h2>
+<p class="font-body-lg text-body-lg text-secondary-fixed opacity-90">Give your items a second life. Trade, share, and connect with your neighbors while reducing your environmental footprint.</p>
+<!-- Simple Quote/Testimonial in Bento style -->
+<div class="mt-xl p-md bg-white/10 backdrop-blur-md rounded-xl border border-white/20 text-left">
+<p class="font-body-md text-on-primary italic mb-sm">"EcoSwap helped me find a new home for my old furniture and I met some amazing neighbors in the process."</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed"></div>
+<div>
+<p class="font-label-sm text-on-primary">Sarah Jenkins</p>
+<p class="text-[11px] text-secondary-fixed uppercase tracking-wider">Local Exchanger</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Form Canvas -->
+<div class="w-full lg:w-1/2 flex flex-col justify-center items-center p-container-padding bg-surface/80 backdrop-blur-sm">
+<div class="w-full max-w-md">
+<!-- Logo for mobile only -->
+<div class="lg:hidden flex justify-center mb-xl">
+<span class="font-display text-headline-md font-bold text-primary">EcoSwap</span>
+</div>
+<div class="mb-xl text-center lg:text-left">
+<h1 class="font-display text-display text-on-surface mb-xs">Welcome back</h1>
+<p class="font-body-md text-on-surface-variant">Log in to your account to start swapping.</p>
+</div>
+<!-- Form Section -->
+<form class="space-y-md">
+<div class="space-y-xs">
+<label class="font-label-sm text-on-surface block px-xs" for="email">Email Address</label>
+<input class="w-full px-md py-sm rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="email" placeholder="hello@example.com" type="email"/>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between items-center px-xs">
+<label class="font-label-sm text-on-surface" for="password">Password</label>
+<a class="font-label-sm text-primary hover:underline transition-all" href="#">Forgot Password?</a>
+</div>
+<input class="w-full px-md py-sm rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="password" placeholder="••••••••" type="password"/>
+</div>
+<button class="w-full py-sm bg-primary text-on-primary font-label-sm rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm active:scale-[0.98]" type="submit">
+                        Sign In
+                    </button>
+</form>
+<!-- Divider -->
+<div class="relative my-xl">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant"></div>
+</div>
+<div class="relative flex justify-center text-label-sm">
+<span class="px-md bg-surface text-on-surface-variant font-label-sm">Or continue with</span>
+</div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-md">
+<button class="flex items-center justify-center gap-sm py-sm px-md border border-outline-variant rounded-xl bg-surface-container-lowest hover:bg-surface-container hover:border-primary transition-all active:scale-[0.98]">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.27.81-.57z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-sm">Google</span>
+</button>
+<button class="flex items-center justify-center gap-sm py-sm px-md border border-outline-variant rounded-xl bg-surface-container-lowest hover:bg-surface-container hover:border-primary transition-all active:scale-[0.98]">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.88-3.12 1.87-2.38 5.98.45 7.13-.57 1.5-1.31 2.99-2.5 4zm-4.42-14.16c-.07-2.31 1.95-4.23 4.21-4.12.23 2.5-2.14 4.54-4.21 4.12z"></path>
+</svg>
+<span class="font-label-sm">Apple</span>
+</button>
+</div>
+<div class="mt-xl text-center">
+<p class="font-body-md text-on-surface-variant">
+                        Don't have an account? 
+                        <a class="text-primary font-bold hover:underline ml-xs" href="#">Create an Account</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer (No Nav Shell logic as per Transactional rule) -->
+<footer class="bg-surface-container-highest py-md border-t border-outline-variant">
+<div class="max-w-7xl mx-auto px-container-padding flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="flex items-center gap-sm">
+<span class="font-display text-headline-md font-bold text-primary">EcoSwap</span>
+<span class="text-on-surface-variant text-label-sm border-l border-outline-variant pl-sm ml-sm">© 2024 EcoSwap. All rights reserved.</span>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Help Center</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>

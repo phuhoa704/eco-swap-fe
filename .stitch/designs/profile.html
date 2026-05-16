@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Profile - EcoSwap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#256a48",
+                      "secondary-fixed": "#c3ecd7",
+                      "secondary-container": "#c3ecd7",
+                      "primary": "#004529",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#4de082",
+                      "on-tertiary-fixed-variant": "#005227",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-surface": "#191c1e",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#90d5ac",
+                      "inverse-on-surface": "#eff1f3",
+                      "tertiary-fixed": "#6dfe9c",
+                      "on-background": "#191c1e",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f7f9fb",
+                      "surface-container-high": "#e6e8ea",
+                      "primary-fixed-dim": "#90d5ac",
+                      "tertiary": "#004620",
+                      "surface-variant": "#e0e3e5",
+                      "on-tertiary-fixed": "#00210c",
+                      "on-secondary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#abf2c7",
+                      "surface-dim": "#d8dadc",
+                      "surface-container-low": "#f2f4f6",
+                      "secondary-fixed-dim": "#a8cfbc",
+                      "on-primary-fixed-variant": "#005232",
+                      "on-primary-container": "#8fd5ab",
+                      "inverse-surface": "#2d3133",
+                      "background": "#f7f9fb",
+                      "on-primary-fixed": "#002111",
+                      "on-error-container": "#93000a",
+                      "on-secondary-fixed-variant": "#294e3f",
+                      "outline": "#707972",
+                      "surface-container": "#eceef0",
+                      "outline-variant": "#bfc9c0",
+                      "on-tertiary-container": "#4de082",
+                      "on-secondary-fixed": "#002115",
+                      "error-container": "#ffdad6",
+                      "secondary": "#416656",
+                      "tertiary-container": "#00602e",
+                      "on-surface-variant": "#404942",
+                      "primary-container": "#155e3d",
+                      "on-secondary-container": "#476c5b",
+                      "surface-bright": "#f7f9fb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "64px",
+                      "container-padding": "20px",
+                      "card-gap": "16px",
+                      "base": "8px",
+                      "md": "24px",
+                      "lg": "40px",
+                      "xs": "4px",
+                      "sm": "12px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Be Vietnam Pro"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-md": ["Be Vietnam Pro"],
+                      "label-sm": ["Be Vietnam Pro"],
+                      "display": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-organic-blob {
+            background: radial-gradient(circle at 50% 50%, rgba(144, 213, 172, 0.05) 0%, transparent 70%);
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            z-index: -1;
+            top: 0;
+            left: 0;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<div class="bg-organic-blob"></div>
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background shadow-sm docked full-width top-0 z-50">
+<nav class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-lg">
+<span class="font-display text-display font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<div class="hidden md:flex items-center gap-md">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md transition-colors" href="#">Discover</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md transition-colors" href="#">List Item</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md transition-colors" href="#">My Dashboard</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-low rounded-lg transition-colors" data-icon="location_on">location_on</button>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-low rounded-lg transition-colors" data-icon="notifications">notifications</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A professional and friendly headshot of a person with a warm smile, set against a soft-focus outdoor garden background. The lighting is bright and natural, reflecting the eco-friendly and neighborly brand values. The composition is centered, showing the person from the shoulders up, with a high-key aesthetic that fits a clean light-mode UI design." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-container-padding py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Sidebar Navigation -->
+<aside class="lg:col-span-3">
+<div class="flex flex-col gap-sm sticky top-24">
+<h1 class="font-headline-md text-headline-md text-primary mb-md">Settings</h1>
+<nav class="flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-md py-sm rounded-xl bg-primary-container text-on-primary-fixed-variant font-bold transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-body-md">Edit Profile</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+<span class="font-body-md">Account Security</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="notifications_active">notifications_active</span>
+<span class="font-body-md">Notifications</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+<span class="font-body-md">Impact Dashboard</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-xl text-error hover:bg-error-container transition-all mt-lg" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-body-md">Sign Out</span>
+</a>
+</nav>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="lg:col-span-9 space-y-xl">
+<!-- Profile Section -->
+<section class="bg-surface-container-lowest p-lg rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex flex-col md:flex-row md:items-center gap-lg mb-xl">
+<div class="relative group w-32 h-32 shrink-0">
+<img alt="Profile picture" class="w-full h-full rounded-full object-cover border-4 border-surface-container shadow-md" data-alt="A close-up portrait of a cheerful community member in a leafy neighborhood setting, capturing a bright and optimistic mood. The shot is high-quality with soft, diffused sunlight illuminating the face, emphasizing a trustworthy and friendly personality. The overall style is modern and professional, fitting perfectly within a sustainable marketplace interface." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+<button class="absolute bottom-0 right-0 bg-primary text-on-primary p-2 rounded-full shadow-lg transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera">photo_camera</span>
+</button>
+</div>
+<div class="flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Profile Information</h2>
+<p class="text-on-surface-variant font-body-md">Update your personal details and how others see you on EcoSwap.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Display Name</label>
+<input class="w-full px-md py-sm border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none bg-surface-bright transition-all" type="text" value="Alex Rivera"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Location</label>
+<div class="relative">
+<input class="w-full pl-10 pr-md py-sm border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none bg-surface-bright transition-all" type="text" value="Portland, Oregon"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="location_on">location_on</span>
+</div>
+</div>
+<div class="md:col-span-2 space-y-xs">
+<label class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Bio</label>
+<textarea class="w-full px-md py-sm border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none bg-surface-bright transition-all" placeholder="Tell the community about your swapping interests..." rows="4">Avid gardener and community organizer. Love exchanging vintage tools and organic seeds. Let's make our neighborhood more sustainable together!</textarea>
+</div>
+</div>
+</section>
+<!-- Map Picker Visualization -->
+<section class="bg-surface-container-lowest p-lg rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">Service Area</h3>
+<span class="px-sm py-xs bg-secondary-container text-on-secondary-container rounded-full text-label-sm">5 mile radius</span>
+</div>
+<div class="aspect-video w-full rounded-xl overflow-hidden relative border border-outline-variant/20">
+<img alt="Map of Portland" class="w-full h-full object-cover grayscale-[20%]" data-alt="A clean, stylized digital map of Portland, Oregon, showing neighborhood boundaries and green spaces. The map uses a soft color palette of muted greens and grays, consistent with a modern sustainable brand. A subtle circular highlight indicates a service area around a central pin icon, designed to look integrated into a professional web application UI." data-location="Portland, Oregon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWakESYeMt40NULtzJJwDw7fmkG_jUk3IPc5Xu4fSkTwHmNX2d075LAI6UUPpCJpUkOcU38bjKwxxxoWU-6X923OkW3pVirYlm66hKAuGoB4fvFKhrkjeU9nVb5MZpOZOTcNiBQRQfrOja8tjOVNgfitx_LIwivl4RRIgaGIEKl2Ske23pmito6N9tKjzZnyHoMBZe4qWZy_f-LwQuMmmQicrGcpuTBY4cdDjymWRyJnvgzbgjAVlcsFYR-64dxkoiookGZz0xbhA"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-32 h-32 bg-primary/10 border-2 border-primary rounded-full animate-pulse flex items-center justify-center">
+<span class="material-symbols-outlined text-primary scale-150" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Account Security -->
+<section class="bg-surface-container-lowest p-lg rounded-xl shadow-sm border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-lg">Account Security</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-primary uppercase tracking-wider">New Password</label>
+<input class="w-full px-md py-sm border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none bg-surface-bright transition-all" placeholder="••••••••" type="password"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Confirm New Password</label>
+<input class="w-full px-md py-sm border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none bg-surface-bright transition-all" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="mt-lg p-md bg-surface-container rounded-lg flex items-start gap-md">
+<span class="material-symbols-outlined text-surface-tint" data-icon="info">info</span>
+<p class="text-label-sm text-on-surface-variant leading-relaxed">Password must be at least 12 characters long and include a mix of uppercase letters, numbers, and special symbols to ensure your EcoSwap community account remains secure.</p>
+</div>
+</section>
+<!-- Notifications -->
+<section class="bg-surface-container-lowest p-lg rounded-xl shadow-sm border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-lg">Notification Preferences</h2>
+<div class="space-y-md">
+<div class="flex items-center justify-between py-sm border-b border-outline-variant/20">
+<div>
+<p class="font-body-lg text-on-surface font-semibold">New Swap Offers</p>
+<p class="text-label-sm text-on-surface-variant">Get notified when someone makes an offer on your listed items.</p>
+</div>
+<button class="w-12 h-6 bg-primary rounded-full relative transition-colors">
+<span class="absolute right-1 top-1 bg-white w-4 h-4 rounded-full"></span>
+</button>
+</div>
+<div class="flex items-center justify-between py-sm border-b border-outline-variant/20">
+<div>
+<p class="font-body-lg text-on-surface font-semibold">Direct Messages</p>
+<p class="text-label-sm text-on-surface-variant">Receive alerts for new messages from community members.</p>
+</div>
+<button class="w-12 h-6 bg-primary rounded-full relative transition-colors">
+<span class="absolute right-1 top-1 bg-white w-4 h-4 rounded-full"></span>
+</button>
+</div>
+<div class="flex items-center justify-between py-sm">
+<div>
+<p class="font-body-lg text-on-surface font-semibold">Sustainability Impact Reports</p>
+<p class="text-label-sm text-on-surface-variant">Monthly summary of your carbon footprint savings.</p>
+</div>
+<button class="w-12 h-6 bg-outline-variant rounded-full relative transition-colors">
+<span class="absolute left-1 top-1 bg-white w-4 h-4 rounded-full"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row items-center justify-end gap-md pt-lg">
+<button class="w-full sm:w-auto px-xl py-sm text-primary font-bold border-2 border-primary rounded-full hover:bg-surface-container-low transition-all">Cancel Changes</button>
+<button class="w-full sm:w-auto px-xl py-sm bg-primary text-on-primary font-bold rounded-full shadow-lg hover:bg-primary-container active:scale-95 transition-all">Save Profile</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-on-background border-t border-outline-variant dark:border-outline full-width">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-container-padding py-xl max-w-7xl mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant">© 2024 EcoSwap. All rights reserved.</span>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Community Guidelines</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Help Center</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>

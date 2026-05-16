@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSwap - Wooden micro desk</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1e",
+                        "on-tertiary-fixed": "#00210c",
+                        "surface-tint": "#256a48",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#bfc9c0",
+                        "tertiary-container": "#00602e",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#c3ecd7",
+                        "surface-dim": "#d8dadc",
+                        "inverse-surface": "#2d3133",
+                        "background": "#f7f9fb",
+                        "outline": "#707972",
+                        "on-primary-fixed": "#002111",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-container": "#155e3d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002115",
+                        "on-primary-container": "#8fd5ab",
+                        "tertiary-fixed": "#6dfe9c",
+                        "on-surface-variant": "#404942",
+                        "surface-container": "#eceef0",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#004620",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#004529",
+                        "on-surface": "#191c1e",
+                        "tertiary-fixed-dim": "#4de082",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed": "#abf2c7",
+                        "on-tertiary-fixed-variant": "#005227",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "surface-container-low": "#f2f4f6",
+                        "primary-fixed-dim": "#90d5ac",
+                        "inverse-primary": "#90d5ac",
+                        "on-tertiary-container": "#4de082",
+                        "on-primary-fixed-variant": "#005232",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed": "#c3ecd7",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-container": "#476c5b",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#416656",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px",
+                        "xl": "64px",
+                        "container-padding": "20px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .blob-bg {
+            position: fixed;
+            z-index: -1;
+            filter: blur(80px);
+            opacity: 0.05;
+            border-radius: 100%;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen">
+<!-- Background Ornaments -->
+<div class="blob-bg bg-primary w-[500px] h-[500px] -top-64 -left-64"></div>
+<div class="blob-bg bg-tertiary-fixed w-[400px] h-[400px] bottom-0 -right-32"></div>
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background docked full-width top-0 shadow-sm z-50 sticky">
+<nav class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-xl">
+<span class="font-display text-display font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<div class="hidden md:flex items-center gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors px-2 py-1" href="#">Discover</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors px-2 py-1" href="#">List Item</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors px-2 py-1" href="#">My Dashboard</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-low p-2 rounded-full transition-colors active:scale-95 duration-200">location_on</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-low p-2 rounded-full transition-colors active:scale-95 duration-200">notifications</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed active:scale-95 duration-200 cursor-pointer">
+<img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoFpd7wuxdZWq3aHHjPJfRc4lN-lrbaefhHmIjOf-j7Fw5AH1uwe0vBkOP8Rnq_8VGZ2yiQvSTpyqSsG-7RFRRDQHderqE09CvBvkG8PsTNjjx46LzNzHK7VMwac4Brhw3oUFFOMD8tAOxIzctM8O28VaTBW6TO2Sccf6whl9hbkkreXxEZOCNDe8VlR0z-EabjdqR5dMigxCo6Hbu9ZNyftXoW1F6jpxX9lUsPLhviMp26NuPYr77DdQ60uwwclC0ddUsNKQfHoE"/>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-container-padding py-xl">
+<!-- Item Detail Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left: Gallery Section -->
+<div class="lg:col-span-7 flex flex-col gap-md">
+<div class="relative aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-highest shadow-lg group">
+<img class="w-full h-full object-cover" data-alt="A beautifully crafted, minimalist wooden micro desk made of warm oak, positioned in a bright, sunlit corner of a modern apartment. The lighting is soft and natural, emphasizing the grain of the wood and the smooth, rounded edges of the furniture. The overall aesthetic is clean and serene, following the brand's eco-conscious and tactile minimalism. The background is slightly out of focus, showing a lush green houseplant." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<button class="absolute top-4 right-4 bg-surface/80 backdrop-blur-md p-2 rounded-full text-primary hover:bg-surface transition-all">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="grid grid-cols-4 gap-sm">
+<div class="aspect-square rounded-lg overflow-hidden border-2 border-primary cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Close-up detail of a minimalist wooden desk surface showing the high-quality oak texture and smooth finish. The lighting is soft and warm, highlighting the sustainable material. The design feels tactile and high-end, aligned with the EcoSwap community's value for quality secondhand goods." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container hover:opacity-80 transition-opacity cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A wider shot of the wooden micro desk in a home office setting, paired with a modern ergonomic chair and a small desk lamp. The environment is bright and airy, decorated with green plants and sustainable decor. The mood is optimistic and neighborly, reflecting a cozy, functional living space." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container hover:opacity-80 transition-opacity cursor-pointer relative">
+<div class="absolute inset-0 bg-on-background/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface">add</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Item Info Section -->
+<div class="lg:col-span-5 flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<div class="flex items-center gap-sm mb-xs">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded-full">Available</span>
+<span class="px-3 py-1 bg-tertiary-fixed-dim text-on-tertiary-fixed-variant font-label-sm text-label-sm rounded-full">Free</span>
+</div>
+<h1 class="font-display text-display font-bold text-on-background">Wooden micro desk</h1>
+</div>
+<!-- Owner Profile Card -->
+<div class="flex items-center justify-between p-md bg-surface-container-low rounded-xl border border-outline-variant/30">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Owner Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFifgyY_zgxElAO-QOc-KmWnkymudBHRIr8TUb40coihfeYeuVjcx4aiUt93O596Aqob3Z8foZTfqK_5I59FjKdhbrRFPUYIbRHjEzpt12ALWmzMuxUS_HxMzwEE-qDf99G392HoXrgFsTO7kppGFspKZdxKMB1BJQABtQre5MoJYR5m_tKgrtZ7RvQXTVnxKbQvpyDIyMaFHtrMNt-YdgtAxJL2_W5rGdGgvD4-U5Mvk78lUKAJXhdAFE25ktEXPrqWtz6wVJozM"/>
+</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">Julian Rivers</p>
+<div class="flex items-center gap-xs text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm">4.9 (12 swaps)</span>
+</div>
+</div>
+</div>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Profile</button>
+</div>
+<div class="flex flex-col gap-sm">
+<h3 class="font-headline-md text-on-surface">Description</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                        Used for 1 year, great condition. Perfect for small spaces or a minimalist home office setup. Made from sustainably sourced oak. Some very minor scuffs on the back leg, otherwise pristine. Moving out and looking to find this a new home!
+                    </p>
+</div>
+<div class="flex flex-col gap-sm">
+<h3 class="font-headline-md text-on-surface">Location</h3>
+<div class="h-40 w-full rounded-xl overflow-hidden relative">
+<!-- Placeholder for Map -->
+<div class="absolute inset-0 bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover opacity-60" data-alt="A stylized minimalist map snippet showing a peaceful residential neighborhood with green spaces and clean streets. The map uses a soft color palette of mint greens and light greys to maintain the brand's calm and eco-friendly aesthetic. A soft green pin marks the general vicinity of the item location." data-location="Portland, OR" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpCoJlhsKgKyjp6wVyCg-RHp6lZWREyMRiiOMRl8p91UGjr14EU3fVtKxJO3wpOswYMT4d4qmkSGQdwEki_DWP6p-MRXCN1NXHBKV2uF5Nukkksukh1cMCAoWEzRnYkhIK17PgOIZBc26PYcPa96u5fPmu8BHGV4bZiq30FXZxxcOKs5nzLTwSBbabU9GLu1G56ViumTlwUcdjX4KIOj5otGcbADHqnqxExh0v4WRcsvRGgK_b5WnDHotFKhu2qUDO_9cTjxyzCww"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-xs text-on-surface font-label-sm text-label-sm bg-surface/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+                                Portland, OR (2.4 miles away)
+                            </div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-md pt-md">
+<button class="w-full bg-primary-container text-on-primary-container font-headline-md py-4 rounded-full shadow-lg hover:shadow-xl hover:scale-[1.01] transition-all active:scale-95 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">handshake</span>
+                        Make an offer
+                    </button>
+<button class="w-full bg-surface border-2 border-primary text-primary font-headline-md py-4 rounded-full hover:bg-primary-fixed/20 transition-all">
+                        Message Julian
+                    </button>
+</div>
+</div>
+</div>
+<!-- Similar Items Section -->
+<section class="mt-xl">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-display text-display font-bold text-on-surface">Similar Items</h2>
+<a class="text-primary font-label-sm text-label-sm flex items-center gap-xs hover:gap-sm transition-all" href="#">
+                    See all <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-card-gap">
+<!-- Card 1 -->
+<div class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A small, modern side table made of bamboo, sitting in a bright room with a minimalist aesthetic. The photo is high-quality with soft, green-tinted shadows, fitting the tactile and eco-conscious brand identity. A single ceramic vase sits on top." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[11px] rounded-full">New</div>
+</div>
+<div class="p-4 flex flex-col gap-xs">
+<h4 class="font-bold text-on-surface truncate">Bamboo Side Table</h4>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[12px]">
+<span>1.2 miles away</span>
+<span class="text-primary font-bold">Free</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pair of wooden monitors stands for a clean office desk setup. The wood has a rich, warm tone and the lighting is crisp and bright. The style is professional yet approachable, echoing the neighborly community center feel of EcoSwap." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-secondary-container text-on-secondary-container font-label-sm text-[11px] rounded-full">Used</div>
+</div>
+<div class="p-4 flex flex-col gap-xs">
+<h4 class="font-bold text-on-surface truncate">Dual Monitor Stand</h4>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[12px]">
+<span>3.5 miles away</span>
+<span class="text-primary font-bold">Free</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist pine wood wall shelf with leather straps, displayed against a light off-white wall. The lighting is high-key and modern. The image evokes a sense of trust and quality, typical of the EcoSwap discovery card architecture." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+<div class="p-4 flex flex-col gap-xs">
+<h4 class="font-bold text-on-surface truncate">Wall Shelf with Straps</h4>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[12px]">
+<span>0.8 miles away</span>
+<span class="text-primary font-bold">Free</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="aspect-square relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A simple, sturdy wooden stool with a natural finish, standing in a sun-drenched room. The image feels human-first and avoids corporate stiffness, showcasing the beauty of pre-loved items in a premium way." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+</div>
+<div class="p-4 flex flex-col gap-xs">
+<h4 class="font-bold text-on-surface truncate">Solid Oak Stool</h4>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[12px]">
+<span>5.1 miles away</span>
+<span class="text-primary font-bold">Free</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-on-background border-t border-outline-variant dark:border-outline mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-container-padding py-xl max-w-7xl mx-auto gap-md">
+<div class="flex flex-col gap-xs items-center md:items-start">
+<span class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant">© 2024 EcoSwap. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Community Guidelines</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Help Center</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>

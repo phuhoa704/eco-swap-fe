@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>List an Item - EcoSwap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1e",
+                        "on-tertiary-fixed": "#00210c",
+                        "surface-tint": "#256a48",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#bfc9c0",
+                        "tertiary-container": "#00602e",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#c3ecd7",
+                        "surface-dim": "#d8dadc",
+                        "inverse-surface": "#2d3133",
+                        "background": "#f7f9fb",
+                        "outline": "#707972",
+                        "on-primary-fixed": "#002111",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-container": "#155e3d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002115",
+                        "on-primary-container": "#8fd5ab",
+                        "tertiary-fixed": "#6dfe9c",
+                        "on-surface-variant": "#404942",
+                        "surface-container": "#eceef0",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#004620",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#004529",
+                        "on-surface": "#191c1e",
+                        "tertiary-fixed-dim": "#4de082",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed": "#abf2c7",
+                        "on-tertiary-fixed-variant": "#005227",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "surface-container-low": "#f2f4f6",
+                        "primary-fixed-dim": "#90d5ac",
+                        "inverse-primary": "#90d5ac",
+                        "on-tertiary-container": "#4de082",
+                        "on-primary-fixed-variant": "#005232",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed": "#c3ecd7",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-container": "#476c5b",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#416656",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "lg": "40px",
+                        "md": "24px",
+                        "xl": "64px",
+                        "container-padding": "20px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-blob {
+            position: fixed;
+            z-index: -1;
+            filter: blur(80px);
+            border-radius: 50%;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- Background Ornaments -->
+<div class="organic-blob bg-primary w-[500px] h-[500px] -top-20 -left-20"></div>
+<div class="organic-blob bg-tertiary-fixed w-[400px] h-[400px] bottom-0 -right-20"></div>
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background shadow-sm docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-xl">
+<span class="font-display text-display font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<nav class="hidden md:flex gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors px-3 py-1" href="#">Discover</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">List Item</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-lg transition-colors px-3 py-1" href="#">My Dashboard</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors" data-icon="location_on">location_on</button>
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors" data-icon="notifications">notifications</button>
+<div class="w-10 h-10 rounded-full bg-secondary-container overflow-hidden border border-outline-variant">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A professional headshot of a smiling young adult with a friendly expression, captured in a brightly lit, modern indoor setting. The lighting is soft and natural, emphasizing a clean and approachable neighborly persona. The background is a soft-focus minimalist interior with hints of green indoor plants, maintaining the brand's sustainable and community-focused aesthetic." src="https://lh3.googleusercontent.com/aida/ADBb0ugecQ9m2GGFRCLaDXm35RKd0mEYrXGZLwXCsNYBTahg-D7zR7vZ92pGG6FgQprH-6EKqgq1yKFxbArOaiZhBkRGlC0V5i1NKqMZA3QOxp-NoZYRRyL04v1bPcLemK4KcbBNsK1H7NdBhC9QMeB8YABhzBgxL3DSQhWv62KtUPB0HwQlBttSDRuvNKpdXJ6uYow2q2vUG5p0mj3kiDMtYgQ1EKL34AN1Jhz1IfuQQCfZfa0tGAzrdf19udqfEJK9jvT29F1FsSXEBQ"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow py-xl px-container-padding">
+<div class="max-w-2xl mx-auto">
+<!-- Progress Indicator -->
+<div class="mb-lg">
+<div class="flex justify-between items-center mb-base">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Step 1 of 3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Details</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3 rounded-full"></div>
+</div>
+</div>
+<!-- Header Section -->
+<div class="mb-lg text-center">
+<h1 class="font-display text-display text-on-surface mb-xs">What are you swapping today?</h1>
+<p class="text-on-surface-variant">Give your pre-loved items a second life in your community.</p>
+</div>
+<!-- Form Content -->
+<form class="space-y-lg">
+<!-- Photo Upload Section -->
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block">Item Photos</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<button class="border-2 border-dashed border-outline-variant rounded-xl aspect-[4/3] flex flex-col items-center justify-center gap-base hover:border-primary hover:bg-primary/5 transition-all group" type="button">
+<span class="material-symbols-outlined text-[48px] text-outline group-hover:text-primary" data-icon="add_a_photo">add_a_photo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary">Add Photo</span>
+</button>
+<div class="relative rounded-xl overflow-hidden aspect-[4/3] shadow-sm border border-outline-variant group">
+<img alt="Example furniture" class="w-full h-full object-cover" data-alt="A beautifully restored mid-century modern wooden chair sitting in a sun-drenched, minimalist living room. The wood has a warm, natural glow, and the upholstery is a soft mint green fabric that complements the EcoSwap color palette. The setting is clean and airy, with soft shadows and a high-key lighting style that evokes trust and quality in a community marketplace." src="https://lh3.googleusercontent.com/aida/ADBb0uiNR-Pl_FY-Fdy36CEsGu6UI_BqW6f7fVcyYPAko1sUnxobsvQQ-KP-wigyT21lFWZMHm01crLl-zBuz68ONAM3I7T1_j2i-LqfoX0AskPvb-564-UoBAA-bDV6DIKu2ILn9LVBKLCtg3htWHbIzsuO1BeabC8t4Ld-AdQ-iADpYv_P5sT0mk0wDjI5UAN0zZA9dQ7FXxlZS4t9O_YOw9t-wkXWAydLY9YjKHb0fUd5Sz4M7-AqZIWSmpPDWRxk-dJ6cBGFVmcAoQ"/>
+<button class="absolute top-2 right-2 bg-on-background/60 text-white p-1 rounded-full hover:bg-on-background transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<p class="text-label-sm text-on-surface-variant italic">Tip: Clear, bright photos in natural light help items swap faster.</p>
+</div>
+<!-- Fields Grid -->
+<div class="grid grid-cols-1 gap-md">
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block" for="title">Item Title</label>
+<input class="w-full px-md py-sm rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-outline-variant" id="title" placeholder="e.g., Vintage Wooden Side Table" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block" for="category">Category</label>
+<div class="relative">
+<select class="w-full appearance-none px-md py-sm rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all cursor-pointer" id="category">
+<option>Select Category</option>
+<option>Furniture</option>
+<option>Electronics</option>
+<option>Home Decor</option>
+<option>Garden</option>
+<option>Books</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-outline-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block" for="swap-option">Swap Option</label>
+<div class="relative">
+<select class="w-full appearance-none px-md py-sm rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all cursor-pointer" id="swap-option">
+<option>Free</option>
+<option>Swap for specific item</option>
+<option>Open to offers</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-outline-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block" for="description">Description</label>
+<textarea class="w-full px-md py-sm rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-outline-variant resize-none" id="description" placeholder="Describe the item's condition, dimensions, and any unique features..." rows="4"></textarea>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase block" for="keywords">Keywords</label>
+<div class="flex flex-wrap gap-xs mb-xs">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm flex items-center gap-1">Vintage <span class="material-symbols-outlined text-[14px] cursor-pointer" data-icon="close">close</span></span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm flex items-center gap-1">Solid Wood <span class="material-symbols-outlined text-[14px] cursor-pointer" data-icon="close">close</span></span>
+</div>
+<input class="w-full px-md py-sm rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-outline-variant" id="keywords" placeholder="Add keywords to help people find your item..." type="text"/>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col md:flex-row gap-md pt-lg">
+<button class="flex-1 bg-primary text-white font-bold py-md rounded-full hover:shadow-lg hover:shadow-primary/20 active:scale-95 transition-all duration-200 order-1 md:order-2" type="submit">Next</button>
+<button class="flex-1 border-2 border-primary text-primary font-bold py-md rounded-full hover:bg-primary/5 active:scale-95 transition-all duration-200 order-2 md:order-1" type="button">Save Draft</button>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-on-background border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-container-padding py-xl max-w-7xl mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-display text-headline-md font-bold text-primary dark:text-primary-fixed">EcoSwap</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant">© 2024 EcoSwap. All rights reserved.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all" href="#">Community Guidelines</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all" href="#">Sustainability Impact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all" href="#">Help Center</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+</body></html>
