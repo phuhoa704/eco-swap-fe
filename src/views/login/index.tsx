@@ -31,6 +31,8 @@ export const LoginPage = () => {
     }
   };
 
+  const handleLoginWithGoogle = async () => {};
+
   const handleSignup = async (data: SignupFormValues) => {
     await registerMutation.mutateAsync(data);
   };
@@ -125,6 +127,7 @@ export const LoginPage = () => {
           <div className="grid grid-cols-2 gap-3">
             <button
               id="auth-google-btn"
+              onClick={() => signIn("google", { callbackUrl: "/" })}
               type="button"
               className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-outline-variant text-sm font-medium hover:bg-surface-container-low transition-colors"
             >

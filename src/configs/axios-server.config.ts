@@ -13,6 +13,7 @@ export const axiosServerInstance = axios.create({
 
 axiosServerInstance.interceptors.request.use(async (config) => {
   const session = await getServerSession(authOptions);
+  console.log("session", session);
   if (session?.accessToken) {
     config.headers.Authorization = `Bearer ${session.accessToken}`;
   }

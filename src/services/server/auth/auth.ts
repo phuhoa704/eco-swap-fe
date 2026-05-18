@@ -26,3 +26,20 @@ export async function register(data: {
     return null;
   }
 }
+
+export async function loginWithGoogle(data: {
+  email: string;
+  name: string;
+  image: string;
+}) {
+  try {
+    const res = await axiosServerInstance.post(apis.loginWithGoogle, data);
+    if (res.data) {
+      return res.data;
+    }
+    return null;
+  } catch (error) {
+    console.error("Login with Google Error:", error);
+    return null;
+  }
+}

@@ -1,6 +1,7 @@
 import NextAuth from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
-import { login } from "@/services/server/auth";
+import GoogleProvider from "next-auth/providers/google";
+import { login, loginWithGoogle } from "@/services/server/auth";
 
 export const authOptions = {
   providers: [
@@ -24,16 +25,47 @@ export const authOptions = {
         return null;
       },
     }),
+    GoogleProvider({
+      clientId: process.env.AUTH_GOOGLE_ID as string,
+      clientSecret: process.env.AUTH_GOOGLE_SECRET as string,
+    }),
   ],
   callbacks: {
-    async jwt({ user, token }: any) {
-      if (user) {
+    async signIn({ user, account }: any) {
+      if (account?.provider === "google") {
+        try {
+          const res = await loginWithGoogle({
+            email: user.email as string,
+            name: user.name as string,
+            image: user.image as string,
+          });
+          if (res?.data?.token) {
+            // Attach the backend token to the NextAuth user object
+            // This gets passed directly into the `jwt` callback below
+            user.accessToken = res.data.token;
+          } else {
+            return false; // backend login failed, cancel sign in
+          }
+        } catch (error) {
+          console.error("Google backend login error:", error);
+          return false;
+        }
+      }
+      return true;
+    },
+    async jwt({ token, user, account }: any) {
+      // `user` and `account` are only available right after sign-in
+      if (account) {
+        token.provider = account.provider;
+      }
+      if (user?.accessToken) {
         token.accessToken = user.accessToken;
       }
       return token;
     },
     async session({ session, token }: any) {
       session.accessToken = token.accessToken;
+      session.provider = token.provider;
       return session;
     },
   },
